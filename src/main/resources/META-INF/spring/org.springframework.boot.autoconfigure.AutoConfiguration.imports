@@ -1,0 +1,7 @@
+com.insight.storytrace.config.StoryTraceAutoConfiguration
+com.insight.storytrace.config.WebClientStoryTraceAutoConfiguration
+com.insight.storytrace.config.SpringCloudOpenFeignAutoConfiguration
+com.insight.storytrace.config.HibernateStoryTraceAutoConfiguration
+com.insight.storytrace.config.MongoStoryTraceAutoConfiguration
+com.insight.storytrace.config.RedisStoryTraceAutoConfiguration
+com.insight.storytrace.config.RedisConnectionTraceAutoConfiguration

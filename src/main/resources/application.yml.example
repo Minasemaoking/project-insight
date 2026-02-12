@@ -1,0 +1,81 @@
+# Story Trace 配置範例
+# 複製此檔案為 application.yml 並根據需求調整
+
+story-trace:
+  # 總開關（預設：false）
+  enabled: true
+
+  # 觸發條件
+  trigger:
+    # Header 名稱
+    header-name: X-Story-Trace
+    # Header 值
+    header-value: on
+    # 路徑白名單（支援 Ant 風格萬用字元）
+    path-include:
+      - /api/**
+      - /orders/**
+    # 路徑黑名單
+    path-exclude:
+      - /actuator/**
+      - /health
+      - /metrics
+
+  # 輸出設定
+  output:
+    # 輸出目錄
+    dir: build/story-trace
+    # 保留最近 N 個 trace
+    max-traces: 100
+    # 是否自動打開瀏覽器
+    auto-open: false
+    # 是否同時輸出 JSON
+    json-enabled: false
+
+  # 限制設定
+  limits:
+    # 每個 trace 最大事件數
+    max-events-per-trace: 2000
+    # 字串最大長度
+    max-string-len: 500
+    # 集合最大元素數
+    max-collection-items: 20
+    # JSON 最大深度
+    max-json-depth: 5
+    # SQL 參數最大數量
+    max-sql-params: 50
+    # 慢事件閾值（毫秒）
+    slow-event-threshold-ms: 1000
+
+  # 遮罩設定
+  mask:
+    # 需要遮罩的欄位（精確匹配）
+    keys:
+      - password
+      - token
+      - authorization
+      - secret
+      - cardNo
+      - idNumber
+      - creditCard
+      - apiKey
+    # 需要遮罩的正則表達式
+    regex:
+      - ".*(pass|pwd|token|auth|secret|card|ssn).*"
+    # 遮罩字元
+    mask-char: "***"
+    # 是否遮罩 request body
+    mask-request-body: false
+    # 是否遮罩 response body
+    mask-response-body: false
+
+  # 包含的業務包路徑（AOP 攔截範圍）
+  package-include:
+    - com.yourcompany
+    - org.yourproject
+
+  # 允許的環境
+  allowed-environments:
+    - dev
+    - staging
+    - local

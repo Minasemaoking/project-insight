@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew build:*)",
+      "Bash(gradle wrapper:*)",
+      "Bash(chmod:*)",
+      "Bash(./gradlew clean build:*)",
+      "Bash(curl:*)",
+      "Bash(./gradlew publishToMavenLocal:*)",
+      "Bash(./gradlew test:*)",
+      "Bash(javac:*)",
+      "Bash(java:*)",
+      "Bash(grep:*)",
+      "Bash(python3:*)",
+      "Bash(find:*)"
+    ]
+  }
+}

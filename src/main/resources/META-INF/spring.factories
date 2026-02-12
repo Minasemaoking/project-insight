@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.insight.storytrace.config.StoryTraceAutoConfiguration,\
+com.insight.storytrace.config.WebClientStoryTraceAutoConfiguration

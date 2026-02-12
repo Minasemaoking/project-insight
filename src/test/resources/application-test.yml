@@ -1,0 +1,20 @@
+story-trace:
+  enabled: true
+  trigger:
+    header-name: X-Story-Trace
+    header-value: on
+    path-include:
+      - /api/**
+  output:
+    dir: build/test-story-trace
+    max-traces: 10
+  limits:
+    max-events-per-trace: 100
+    max-string-len: 200
+    max-collection-items: 10
+  mask:
+    keys:
+      - password
+      - token
+  package-include:
+    - com.insign
