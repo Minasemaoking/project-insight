@@ -11,7 +11,7 @@ class SourceLocationResolverTest {
     @Test
     void testGetMethodLineNumber() {
         // 使用实际的项目路径测试
-        String projectPath = "/Users/Timothy/IdeaProjects/gemini";
+        String projectPath = "/path/to/your/project";
         SourceLocationResolver resolver = new SourceLocationResolver(projectPath);
 
         // 测试 FacebookController.createMessageCampaign 方法
@@ -27,7 +27,7 @@ class SourceLocationResolverTest {
 
     @Test
     void testGetSourceFilePath() {
-        String projectPath = "/Users/Timothy/IdeaProjects/gemini";
+        String projectPath = "/path/to/your/project";
         SourceLocationResolver resolver = new SourceLocationResolver(projectPath);
 
         String filePath = resolver.getSourceFilePath("ai.omnichat.controller.FacebookController");
@@ -39,7 +39,7 @@ class SourceLocationResolverTest {
 
     @Test
     void testMethodNotFound() {
-        String projectPath = "/Users/Timothy/IdeaProjects/gemini";
+        String projectPath = "/path/to/your/project";
         SourceLocationResolver resolver = new SourceLocationResolver(projectPath);
 
         Integer lineNumber = resolver.getMethodLineNumber(

@@ -112,7 +112,7 @@ public class StoryTraceProperties {
 
         /**
          * 項目根路徑（用於生成 IDE 跳轉鏈接）
-         * 例如：/Users/Timothy/IdeaProjects/gemini
+         * 例如：/path/to/your/project
          */
         private String projectPath;
     }
